@@ -13,6 +13,7 @@
       <a class="brand" href="index.html">AMARE PARIS TRAVEL</a>
       <div class="menu">
         <a href="index.html">가이드</a>
+        <a href="index.html#store">스토어</a>
         <a href="about.html">소개</a>
         <a href="privacy.html">제휴·정책</a>
       </div>
@@ -57,6 +58,55 @@
         </div>
       </article>
     </section>
+
+    <section id="store" class="store">
+      <div class="store-head">
+        <span class="tag">CREATOR STOCK PACKS</span>
+        <h2>4K B-Roll Store</h2>
+        <p class="lead">릴스·쇼츠·틱톡 크리에이터를 위한 로열티 프리 4K 세로(9:16) 영상 팩입니다. 직접 촬영한 2160×3840 H.265 클립을 워터마크 없이, 저작권 표시 없이 바로 편집에 쓸 수 있습니다.</p>
+      </div>
+
+      <div class="store-actions">
+        <a class="btn" href="https://busanvibes.gumroad.com" data-store-link="allPacks" target="_blank" rel="noopener">Browse All Packs on Gumroad</a>
+        <a class="btn btn-alt" href="https://busanvibes.gumroad.com" data-store-link="megaBundle" target="_blank" rel="noopener">All-in-One Mega Bundle ($29)</a>
+        <a class="btn btn-outline" href="https://busanvibes.gumroad.com" data-store-link="freeStarter" target="_blank" rel="noopener">Free 3-Clip Starter Pack ($0)</a>
+      </div>
+      <p class="store-hint">Mega Bundle과 Free Starter Pack은 전용 상품이 공개되는 대로 각 링크에 연결됩니다. 지금은 Gumroad 스토어로 이동합니다.</p>
+
+      <div class="grid store-grid">
+        <article class="card store-card">
+          <img src="assets/store/pack16-vietnam-cafe-food-apartment.webp" alt="Vietnam Café, Food &amp; Apartment Views 4K Vertical Pack 커버 — 카페 홀, 비빔밥, 야간 아파트 외관 미리보기" width="640" height="480" loading="lazy" />
+          <div class="card-body">
+            <div class="card-meta">B-ROLL PACK 16 · 10 CLIPS · 9:16 4K · $10</div>
+            <h3>베트남 카페·음식·아파트 뷰 4K 세로 팩</h3>
+            <p>발코니에서 내려다본 카페 홀, 콘크리트 카페, 김 오르는 반쭌, 계란 노른자 비빔밥 클로즈업, 빈 아파트와 야간 외관까지 — 10클립 · 1분 11초.</p>
+            <a class="btn" href="https://busanvibes.gumroad.com/l/vietnam-cafe-food-apartment-views-4k-vertical-pack" target="_blank" rel="noopener">Gumroad에서 보기</a>
+          </div>
+        </article>
+
+        <article class="card store-card">
+          <img src="assets/store/pack15-apartment-rooftop-pool.webp" alt="Apartment Tour, Rooftop Pool &amp; Lake View 4K Vertical Pack 커버 — 루프탑 인피니티 풀, 호수 공원, 아파트 내부 미리보기" width="640" height="480" loading="lazy" />
+          <div class="card-body">
+            <div class="card-meta">B-ROLL PACK 15 · 15 CLIPS · 9:16 4K · $10</div>
+            <h3>아파트 투어·루프탑 인피니티 풀·호수 뷰 4K 세로 팩</h3>
+            <p>노을 지는 루프탑 인피니티 풀, 위에서 내려다본 원형 호수 공원, 발코니 뷰와 빈 아파트·주방 투어 — 15클립 · 1분 43초.</p>
+            <a class="btn" href="https://busanvibes.gumroad.com/l/apartment-tour-rooftop-pool-lake-view-4k-vertical-pack" target="_blank" rel="noopener">Gumroad에서 보기</a>
+          </div>
+        </article>
+
+        <article class="card store-card">
+          <img src="assets/store/pack14-vietnamese-hotpot.webp" alt="Vietnamese Hotpot, Bánh Cuốn &amp; Rice Bowls 4K Vertical Pack 커버 — 훠궈, 반쭌, 비빔밥 미리보기" width="640" height="480" loading="lazy" />
+          <div class="card-body">
+            <div class="card-meta">B-ROLL PACK 14 · 15 CLIPS · 9:16 4K · $10</div>
+            <h3>베트남 훠궈·반쭌·덮밥 4K 세로 팩</h3>
+            <p>부글부글 끓는 훠궈와 마블링 소고기, 반쭌, 국수·우동, 코코넛 음료, 비빔밥까지 — 15클립 · 2분 18초.</p>
+            <a class="btn" href="https://busanvibes.gumroad.com/l/vietnamese-hotpot-banh-cuon-rice-bowls-4k-vertical-pack" target="_blank" rel="noopener">Gumroad에서 보기</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="store-note">Gumroad에서 결제 즉시 다운로드 · 로열티 프리 상업용 라이선스 · 저작권 표시 불필요 · 현재 B-Roll 팩 16종과 디지털 템플릿 5종, 총 21개 상품 공개 중.</p>
+    </section>
   </main>
 
   <footer>
@@ -68,5 +118,18 @@
       </div>
     </div>
   </footer>
+
+  <!-- Store links — replace the three URLs here only; every [data-store-link] button on this page reads them. -->
+  <script>
+    window.AMARE_STORE_LINKS = {
+      allPacks: "https://busanvibes.gumroad.com",
+      megaBundle: "https://busanvibes.gumroad.com",
+      freeStarter: "https://busanvibes.gumroad.com"
+    };
+    document.querySelectorAll("[data-store-link]").forEach(function (a) {
+      var url = window.AMARE_STORE_LINKS[a.getAttribute("data-store-link")];
+      if (url) a.setAttribute("href", url);
+    });
+  </script>
 </body>
 </html>
